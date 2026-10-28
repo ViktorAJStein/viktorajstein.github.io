@@ -5,13 +5,11 @@ layout: single
 author_profile: true
 ---
 
-- **SympFormer: Inertial Attention Blocks from Damped Hamiltonian Dynamics on Spaces of Probability Measures.**
+- **SympFormer: Inertial Attention Blocks from Damped Hamiltonian Dynamics on Spaces of Probability Measures**
   - Oberwolfach workshop [Flows on Measure Spaces and Applications in Machine Learning](https://www.mfo.de/www/activity/2613), March 2026.
   - Minisymposium [PDE, Measure Transport, and Geometric Perspectives on Generative Modeling](https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=89720) at the [SIAM Conference on Mathematics of Data Science](https://www.siam.org/conferences-events/siam-conferences/mds26/), Salt Lake City, Utah, USA, November 2026.
   - [One World Seminar on Mathematics of Machine Learning](https://sites.google.com/view/oneworldml/home), Online, November 2026
   - Group Seminar, [Chair for Mathematical Foundations of AI](https://www.math.lmu.de/math4ai/en/), [LMU](https://www.lmu.de/en/), Munich, October 2026.
-
-- **Gradient flows on probability measures and their inertial variants: from Wasserstein geometry to Transformers**
   - Applied Numerical Analysis Seminar, Technical University of Munich, 28 May 2026.
   - [Applied Analysis Seminar](https://biostruct.iwr.uni-heidelberg.de/applied/talks/s2526/stein/), University of Heidelberg, 12 May 2026.
   - [Learning and Optimization in Luminy](https://conferences.cirm-math.fr/3630.html) (LOL'26), 29 June–3 July 2026.
@@ -35,8 +33,6 @@ author_profile: true
   - Poster at the Gradient Structures Workshop, Augsburg, February 2026.
   - Poster at TUM's research retreat *Advanced Mathematical Methods in Data Analysis and Signal Processing*, Tutzing, March 2026 (**Best Poster Award**).
   - Poster in the [Computational Optimal Transport workshop](https://focm2026.univie.ac.at/?page_id=1546) at [Foundations of Computational Mathematics 2026](https://focm2026.univie.ac.at/), Vienna, July 2026.
-
-- **Wasserstein gradient flows of MMD-regularized $f$-divergences**
   - Minisymposium [Optimal Transport in Imaging – Flows, Regularization, and Machine Learning](https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=89413) at the [SIAM Conference on Imaging Science](https://www.siam.org/conferences-events/siam-conferences/is26/), Salt Lake City, Utah, USA, November 2026.
 
 - **Approximating $f$-Divergences with Rank Statistics**
