@@ -10,6 +10,7 @@ author_profile: true
   - Minisymposium [PDE, Measure Transport, and Geometric Perspectives on Generative Modeling](https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=89720) at the [SIAM Conference on Mathematics of Data Science](https://www.siam.org/conferences-events/siam-conferences/mds26/), Salt Lake City, Utah, USA, November 2026.
   - [One World Seminar on Mathematics of Machine Learning](https://sites.google.com/view/oneworldml/home), Online, November 2026
   - Group Seminar, [Chair for Mathematical Foundations of AI](https://www.math.lmu.de/math4ai/en/), [LMU](https://www.lmu.de/en/), Munich, October 2026.
+  - SIAM Dynamical Systems 2027, Minisymposium \enquote{Infinite-Dimensional Dynamics: Theory and Applications in Learning and Sampling}, Atlanta, USA.
   - Applied Numerical Analysis Seminar, Technical University of Munich, 28 May 2026.
   - [Applied Analysis Seminar](https://biostruct.iwr.uni-heidelberg.de/applied/talks/s2526/stein/), University of Heidelberg, 12 May 2026.
   - [Learning and Optimization in Luminy](https://conferences.cirm-math.fr/3630.html) (LOL'26), 29 June–3 July 2026.
