@@ -6,8 +6,10 @@ author_profile: false
 ---
 
 <p>
-This map shows conferences, workshops, seminars, and visits.
-Blue markers indicate past trips; red markers indicate future ones.
+This map shows conferences, workshops, in-person seminars, and research visits.
+Blue markers indicate past events; red markers indicate future ones.
+Online talks and events without a confirmed map location are listed separately below.
+Updated from my November 2026 CV.
 </p>
 
 <div id="travel-map"></div>
@@ -22,6 +24,17 @@ Blue markers indicate past trips; red markers indicate future ones.
     Future
   </span>
 </div>
+
+<section aria-labelledby="online-events-heading">
+  <h2 id="online-events-heading">Online talks</h2>
+  <ul id="online-events"></ul>
+</section>
+
+<section aria-labelledby="unmapped-events-heading">
+  <h2 id="unmapped-events-heading">Other seminars and upcoming events</h2>
+  <p>These entries are not plotted because the CV does not specify an unambiguous physical venue.</p>
+  <ul id="unmapped-events"></ul>
+</section>
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
@@ -67,6 +80,21 @@ const locations = [
         title: "14th BMS Student Conference — What does Adam have to do with symplectic manifolds?",
         date: "February 2026",
         kind: "talk"
+      },
+      {
+        title: "Berlin Mathematical School, What is …? — What are generative probability flows for sampling?",
+        date: "November 2025",
+        kind: "seminar talk"
+      },
+      {
+        title: "TU Berlin, Numerical Modeling of Differential Equations postgraduate seminar — Accelerated Stein Variational Gradient Flow",
+        date: "November 2025",
+        kind: "seminar talk"
+      },
+      {
+        title: "17th Dies Mathematicus, TU Berlin — “Zoom and enhance” geht wirklich – mit Atomic Norm Minimization",
+        date: "25 November 2022",
+        kind: "bachelor’s thesis talk · Best Bachelor’s Thesis Talk Award"
       }
     ]
   },
@@ -113,24 +141,6 @@ const locations = [
         title: "Interpolating between Optimal Transport and KL-regularized Optimal Transport using Rényi Divergences",
         date: "September 2024",
         kind: "colloquium talk"
-      }
-    ]
-  },
-  {
-    city: "Los Angeles, California, USA",
-    lat: 34.0689,
-    lng: -118.4452,
-    status: "past",
-    items: [
-      {
-        title: "Wasserstein Gradient Flows for Moreau Envelopes of f-Divergences in Reproducing Kernel Hilbert Spaces",
-        date: "August 2024",
-        kind: "online seminar talk"
-      },
-      {
-        title: "Accelerated Stein Variational Gradient Flow",
-        date: "April 2025",
-        kind: "online seminar talk"
       }
     ]
   },
@@ -237,7 +247,7 @@ const locations = [
   status: "past",
   items: [
    {
-    title: "Research visit to Levin Maier, Tim Laux' group",
+    title: "Three-day research visit to Tim Laux’s group, Heidelberg University",
     date: "11–13 May 2026",
     kind: "research visit"
    },
@@ -248,6 +258,24 @@ const locations = [
    }
   ]
  },
+  {
+    city: "Munich, Germany",
+    lat: 48.1351,
+    lng: 11.5820,
+    status: "past",
+    items: [
+      {
+        title: "LMU, Chair for Mathematical Foundations of AI — From gradient flows on probability measures to inertial Transformer architectures",
+        date: "October 2026",
+        kind: "group seminar talk"
+      },
+      {
+        title: "TUM, Applied Numerical Analysis Seminar — Gradient flows on probability measures and their inertial variants: from Wasserstein geometry to Transformers",
+        date: "28 May 2026",
+        kind: "seminar talk"
+      }
+    ]
+  },
   {
     city: "Vienna, Austria",
     lat: 48.2082,
@@ -303,13 +331,27 @@ const locations = [
     ]
   },
   {
+    city: "Atlanta, Georgia, USA",
+    lat: 33.7490,
+    lng: -84.3880,
+    status: "future",
+    items: [
+      {
+        title: "SIAM DS27, Infinite-Dimensional Dynamics: Theory and Applications in Learning and Sampling — Gradient Flows on Probability Measures and Their Inertial Variants: from Wasserstein Geometry to Transformers",
+        // The CV's 03/2026 label is inconsistent with DS27; use SIAM's official dates.
+        date: "23–27 May 2027",
+        kind: "minisymposium talk"
+      }
+    ]
+  },
+  {
     city: "Salt Lake City, Utah, USA",
     lat: 40.7608,
     lng: -111.8910,
     status: "future",
     items: [
       {
-        title: "SIAM MDS26 — SympFormer: Accelerated attention blocks via Inertial Dynamics on Density Manifolds",
+        title: "SIAM MDS26 — SympFormer: Inertial Attention Blocks from Damped Hamiltonian Dynamics on Spaces of Probability Measures",
         date: "November 2026",
         kind: "talk"
       },
@@ -321,6 +363,66 @@ const locations = [
     ]
   }
 ];
+
+  const onlineEvents = [
+    {
+      title: "One World Seminar on Mathematics of Machine Learning — Inertial attention: from token dynamics to transformer layers",
+      date: "November 2026",
+      kind: "online seminar talk",
+      status: "future"
+    },
+    {
+      title: "Dynamics Cafe — From Gradient Descent to Damped Mechanics: A Dynamical-Systems View of Optimization",
+      date: "11 December 2026",
+      kind: "online seminar talk",
+      status: "future"
+    },
+    {
+      title: "UCLA Level Set Seminar — Accelerated Stein Variational Gradient Flow",
+      date: "April 2025",
+      kind: "online seminar talk",
+      status: "past"
+    },
+    {
+      title: "UCLA Level Set Seminar — Wasserstein Gradient Flows for Moreau Envelopes of f-Divergences in Reproducing Kernel Hilbert Spaces",
+      date: "19 August 2024",
+      kind: "online seminar talk",
+      status: "past"
+    }
+  ];
+
+  const unmappedEvents = [
+    {
+      title: "Mathematics and Image Analysis 2027 — Wasserstein Gradient Flows of MMD Functionals with Distance Kernels",
+      date: "February 2027",
+      kind: "poster · location to be confirmed",
+      status: "future"
+    },
+    {
+      title: "Benjamin Gess’ Mathematics of Machine Learning seminar — Training Neural Networks at the Edge of Stability",
+      date: "20 March 2026",
+      kind: "expository talk · venue not specified in CV",
+      status: "past"
+    },
+    {
+      title: "Berlin–Leipzig hybrid seminar, Mathematics of Machine Learning — Mode collapse and metastability in Transformers",
+      date: "15 September 2025",
+      kind: "expository talk · hybrid seminar",
+      status: "past"
+    }
+  ];
+
+  function renderEventList(id, events) {
+    document.getElementById(id).innerHTML = events.map((item) => `
+      <li>
+        <strong>${item.title}</strong><br>
+        <span class="travel-map-meta">${item.date} · ${item.kind} · ${item.status === "future" ? "Upcoming" : "Past"}</span>
+      </li>
+    `).join("");
+  }
+
+  renderEventList("online-events", onlineEvents);
+  renderEventList("unmapped-events", unmappedEvents);
 
   const map = L.map("travel-map", {
     scrollWheelZoom: false,
