@@ -59,7 +59,7 @@ author_profile: true
 
 - **Training Neural Networks at the Edge of Stability**  
   [Slides](https://speakerdeck.com/viktorajstein/training-neural-networks-at-the-edge-of-stability)  
-  An overview of [Self-Stabilization: The Implicit Bias of Gradient Descent at the Edge of Stability](https://openreview.net/pdf/58dee9437b8c6a8bd725e2792631e8392f881f19.pdf) and [Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability](https://arxiv.org/pdf/2103.00065), held in [Benjamin Gess'](https://www.bgess.de/) Mathematics of Machine Learning seminar.
+  An overview of [Self-Stabilization: The Implicit Bias of Gradient Descent at the Edge of Stability](https://openreview.net/pdf/58dee9437b8c6a8bd725e2792631e8392f881f19.pdf) and [Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability](https://arxiv.org/pdf/2103.00065), held in [Benjamin Gess'](https://www.bgess.de/) Mathematics of Machine Learning seminar, 20 March 2026.
 
 - **What does Adam have to do with symplectic manifolds? The geometry behind momentum methods in machine learning**  
   [14th BMS Student Conference](https://bmsstudconf.github.io/2026/mschedule.html)  
