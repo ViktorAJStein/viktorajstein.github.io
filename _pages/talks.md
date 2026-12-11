@@ -5,15 +5,24 @@ layout: single
 author_profile: true
 ---
 
+## Upcoming talks and posters
+
+- **15 January 2027:** *Geometry and Dynamics of Attention: From Gradient Flows to Inertial Transformers* — [Mathematical AI Seminar, Fields Institute](https://fieldsinstitute.ca/talks/Geometry-and-Dynamics-Attention-Gradient-Flows-to-Inertial-Transformers), online.
+- **10–12 February 2027:** *Wasserstein Gradient Flows of MMD Functionals with Distance Kernels* — poster at [Mathematics and Image Analysis 2027](https://sites.google.com/view/mia2027/home-page), Berlin, Germany.
+- **May 2027:** *Gradient Flows on Probability Measures and Their Inertial Variants: from Wasserstein Geometry to Transformers* — minisymposium *Infinite-Dimensional Dynamics: Theory and Applications in Learning and Sampling* at the SIAM Conference on Applications of Dynamical Systems (DS27), Atlanta, USA.
+
+## Research talks and posters
+
 - **SympFormer: Inertial Attention Blocks from Damped Hamiltonian Dynamics on Spaces of Probability Measures**
   - Oberwolfach workshop [Flows on Measure Spaces and Applications in Machine Learning](https://www.mfo.de/www/activity/2613), March 2026.
-  - Minisymposium [PDE, Measure Transport, and Geometric Perspectives on Generative Modeling](https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=89720) at the [SIAM Conference on Mathematics of Data Science](https://www.siam.org/conferences-events/siam-conferences/mds26/), Salt Lake City, Utah, USA, November 2026.
-  - [One World Seminar on Mathematics of Machine Learning](https://sites.google.com/view/oneworldml/home), Online, November 2026. [Video](https://www.youtube.com/watch?v=oyErCNjnSPs)
+  - Minisymposia [PDE, Measure Transport, and Geometric Perspectives on Generative Modeling](https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=89720) and *Generative and Statistical Modeling with Learned Geometric Structure* at the [SIAM Conference on Mathematics of Data Science](https://www.siam.org/conferences-events/siam-conferences/mds26/), Salt Lake City, Utah, USA, November 2026.
   - Group Seminar, [Chair for Mathematical Foundations of AI](https://www.math.lmu.de/math4ai/en/), [LMU](https://www.lmu.de/en/), Munich, October 2026.
-  - SIAM Dynamical Systems 2027, Minisymposium \enquote{Infinite-Dimensional Dynamics: Theory and Applications in Learning and Sampling}, Atlanta, USA.
   - Applied Numerical Analysis Seminar, Technical University of Munich, 28 May 2026.
   - [Applied Analysis Seminar](https://biostruct.iwr.uni-heidelberg.de/applied/talks/s2526/stein/), University of Heidelberg, 12 May 2026.
   - [Learning and Optimization in Luminy](https://conferences.cirm-math.fr/3630.html) (LOL'26), 29 June–3 July 2026.
+
+- **Inertial attention: from token dynamics to transformer layers**
+  - [One World Seminar on Mathematics of Machine Learning](https://sites.google.com/view/oneworldml/home), online, November 2026. [Video](https://www.youtube.com/watch?v=oyErCNjnSPs)
 
 - **Accelerated Stein Variational Gradient Flow**
   - Minisymposium "New trends in geometric machine and deep learning", [Computational Methods in Applied Mathematics (CMAM 2026)](https://www.tuwien.at/en/mg/asc/event/cmam2026), 21 July 2026.
@@ -34,6 +43,8 @@ author_profile: true
   - Poster at the Gradient Structures Workshop, Augsburg, February 2026.
   - Poster at TUM's research retreat *Advanced Mathematical Methods in Data Analysis and Signal Processing*, Tutzing, March 2026 (**Best Poster Award**).
   - Poster in the [Computational Optimal Transport workshop](https://focm2026.univie.ac.at/?page_id=1546) at [Foundations of Computational Mathematics 2026](https://focm2026.univie.ac.at/), Vienna, July 2026.
+
+- **Wasserstein gradient flows of MMD-regularized $f$-divergences**
   - Minisymposium [Optimal Transport in Imaging – Flows, Regularization, and Machine Learning](https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=89413) at the [SIAM Conference on Imaging Science](https://www.siam.org/conferences-events/siam-conferences/is26/), Salt Lake City, Utah, USA, November 2026.
 
 - **Approximating $f$-Divergences with Rank Statistics**
@@ -50,8 +61,7 @@ author_profile: true
   - Joint [Applied and Computational Mathematics](https://sc.edu/study/colleges_schools/artsandsciences/mathematics/beyond_classroom/colloquia_and_seminars/acm/index.php) and [RTG Data Science Seminar](https://sc.edu/study/colleges_schools/artsandsciences/mathematics/beyond_classroom/colloquia_and_seminars/rtg_data_science/index.php), University of South Carolina, 30 August 2024. [Slides](https://viktorajstein.github.io/files/Slides_WGF_of_MMD_Functionals_with_Distance_Kernel_and_Cauchy_Problems_on_Quantile_Functions.pdf)
 
 ## Expository talks
-- **From Gradient Descent to Damped Mechanics: A Dynamical-Systems View of Optimization** 
-[Dynamics Cafe - Online seminars on dynamical systems and their applications](https://dynamics-cafe.github.io/), 12.12.2026.
+- **From Gradient Descent to Damped Mechanics: A Dynamical-Systems View of Optimization** — [Dynamics Cafe](https://dynamics-cafe.github.io/), online, 11 December 2026.
 
 - **Moving Mass, Decreasing Energy: Learning Probability Distributions with Wasserstein Gradient Flows**  
   [BMS–BGSMath Junior Meeting 2026](https://www.crm.cat/bms-bgsmath-junior-meeting-2026/), Barcelona, 4 September 2026.  
