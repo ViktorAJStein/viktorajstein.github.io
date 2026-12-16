@@ -22,7 +22,7 @@ author_profile: true
   - [Learning and Optimization in Luminy](https://conferences.cirm-math.fr/3630.html) (LOL'26), 29 June–3 July 2026.
 
 - **Inertial attention: from token dynamics to transformer layers**
-  - [One World Seminar on Mathematics of Machine Learning](https://sites.google.com/view/oneworldml/home), online, November 2026. [Video](https://www.youtube.com/watch?v=oyErCNjnSPs)
+  - [One World Seminar on Mathematics of Machine Learning](https://sites.google.com/view/oneworldml/home), online, November 2026. [Slides](https://speakerdeck.com/viktorajstein/slides-gradient-flows-on-probability-measures-and-their-inertial-variants-from-wasserstein-geometry-to-transformers) · [Video](https://www.youtube.com/watch?v=oyErCNjnSPs)
 
 - **Accelerated Stein Variational Gradient Flow**
   - Minisymposium "New trends in geometric machine and deep learning", [Computational Methods in Applied Mathematics (CMAM 2026)](https://www.tuwien.at/en/mg/asc/event/cmam2026), 21 July 2026.
@@ -51,7 +51,7 @@ author_profile: true
   - Poster at ICML 2026, Seoul, July 2026.
 
 - **Well-Posed KL-Regularized Control via Wasserstein and Kalman–Wasserstein KL Divergences**
-  - Poster at ICML 2026, Seoul, July 2026.
+  - Poster at ICML 2026, Seoul, July 2026. [Slides](https://speakerdeck.com/viktorajstein/icml26-slides-state-space-aware-kl-divergences)
 
 - **Interpolating between Optimal Transport and KL-Regularized Optimal Transport using Rényi Divergences**
   - [University of South Carolina Mathematics Graduate Colloquium](https://sc.edu/study/colleges_schools/artsandsciences/mathematics/beyond_classroom/colloquia_and_seminars/grad_colloquium/index.php), 12 September 2024. [Slides](https://viktorajstein.github.io/files/Slides_Interpolating_between_Optimal_Transport_and_KL_regularized_Optimal_Transport_using_Rényi_Divergences.pdf)
@@ -61,11 +61,11 @@ author_profile: true
   - Joint [Applied and Computational Mathematics](https://sc.edu/study/colleges_schools/artsandsciences/mathematics/beyond_classroom/colloquia_and_seminars/acm/index.php) and [RTG Data Science Seminar](https://sc.edu/study/colleges_schools/artsandsciences/mathematics/beyond_classroom/colloquia_and_seminars/rtg_data_science/index.php), University of South Carolina, 30 August 2024. [Slides](https://viktorajstein.github.io/files/Slides_WGF_of_MMD_Functionals_with_Distance_Kernel_and_Cauchy_Problems_on_Quantile_Functions.pdf)
 
 ## Expository talks
-- **From Gradient Descent to Damped Mechanics: A Dynamical-Systems View of Optimization** — [Dynamics Cafe](https://dynamics-cafe.github.io/), online, 11 December 2026.
+- **From Gradient Descent to Damped Mechanics: A Dynamical-Systems View of Optimization** — [Dynamics Cafe](https://dynamics-cafe.github.io/), online, 11 December 2026. [Slides](https://speakerdeck.com/viktorajstein/from-gradient-descent-to-damped-mechanics-a-dynamical-systems-view-of-optimization-slides)
 
 - **Moving Mass, Decreasing Energy: Learning Probability Distributions with Wasserstein Gradient Flows**  
   [BMS–BGSMath Junior Meeting 2026](https://www.crm.cat/bms-bgsmath-junior-meeting-2026/), Barcelona, 4 September 2026.  
-  [Slides](https://github.com/ViktorAJStein/viktorajstein.github.io/blob/main/files/Moving_mass%2C_decreasing_energy%20-%20Slides_BMS_Conference.pdf)
+  [Slides](https://speakerdeck.com/viktorajstein/moving-mass-decreasing-energy-learning-probability-distributions-with-wasserstein-gradient-flows) · [PDF](https://viktorajstein.github.io/files/Moving_mass%2C_decreasing_energy%20-%20Slides_BMS_Conference.pdf)
 
 - **Training Neural Networks at the Edge of Stability**  
   [Slides](https://speakerdeck.com/viktorajstein/training-neural-networks-at-the-edge-of-stability)  
