@@ -77,10 +77,10 @@ author_profile: true
 
 - **What are … generative probability flows for sampling?**  
   In the [“What is … ?” series](https://whatisseminar.xyz/index.html) of the [Berlin Mathematical School](https://www.math-berlin.de/)  
-  [Slides](https://github.com/ViktorAJStein/viktorajstein.github.io/blob/main/files/What_are_generative_probability_flows_for_sampling_Slides.pdf) · [Video](https://vimeo.com/1134604793)
+  [Slides](https://speakerdeck.com/viktorajstein/proposed-abstract-what-are-generative-probability-flows-for-sampling) · [PDF](https://viktorajstein.github.io/files/What_are_generative_probability_flows_for_sampling_Slides.pdf) · [Video](https://vimeo.com/1134604793)
 
 - **Mode collapse and metastability in transformers**  
-  [Slides](https://viktorajstein.github.io/files/Mode_collapse_and_metastability.pdf)  
+  [Slides](https://speakerdeck.com/viktorajstein/mode-collapse-and-metastability-in-transformers) · [PDF](https://viktorajstein.github.io/files/Mode_collapse_and_metastability.pdf)<br>
   An overview of [The emergence of clusters in self-attention dynamics](https://arxiv.org/abs/2305.05465) and [A Unified Perspective on the Dynamics of Deep Transformers](https://arxiv.org/abs/2501.18322), held in [Benjamin Gess'](https://www.bgess.de/) Mathematics of Machine Learning seminar, [Berlin–Leipzig Hybrid Seminar SS25](https://www.bgess.de/index.php/teaching/berlin-leipzig-online-seminar-ss25-mathematics-of-machine-learning/).
 
 - **“Zoom and enhance” geht wirklich – mit Atomic Norm Minimization**  
