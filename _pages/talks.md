@@ -48,7 +48,7 @@ author_profile: true
   - Minisymposium [Optimal Transport in Imaging – Flows, Regularization, and Machine Learning](https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=89413) at the [SIAM Conference on Imaging Science](https://www.siam.org/conferences-events/siam-conferences/is26/), Salt Lake City, Utah, USA, November 2026.
 
 - **Approximating $f$-Divergences with Rank Statistics**
-  - Poster at ICML 2026, Seoul, July 2026.
+  - Poster at ICML 2026, Seoul, July 2026. [Slides](https://speakerdeck.com/viktorajstein/approximating-f-divergences-with-rank-statistics) · [PDF](https://viktorajstein.github.io/files/Approximating_f_Divergences_with_Rank_Statistics.pdf)
 
 - **Well-Posed KL-Regularized Control via Wasserstein and Kalman–Wasserstein KL Divergences**
   - Poster at ICML 2026, Seoul, July 2026. [Slides](https://speakerdeck.com/viktorajstein/icml26-slides-state-space-aware-kl-divergences)
